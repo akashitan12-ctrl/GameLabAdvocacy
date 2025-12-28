@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Game Lab</title>
+  <script>
+    let slide = 0;
+    function showSlide(n) {
+      const slides = document.getElementsByClassName('slide');
+      for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = 'none';
+      }
+      slide = n;
+      slides[slide].style.display = 'block';
+    }
+  </script>
+</head>
+<body>
+
+  <!-- Slide 1: Home -->
+  <div class="slide" style="display:block;">
+    <h1 align="center">Game Lab</h1>
+    <p align="center"><em>A systematic design to improve gaming and solving skills</em></p>
+    <hr>
+    <p align="center">
+      <button onclick="showSlide(1)">Objectives</button>
+      <button onclick="showSlide(2)">How</button>
+      <button onclick="showSlide(3)">Goals</button>
+    </p>
+  </div>
+
+  <!-- Slide 2: Objectives -->
+  <div class="slide" style="display:none;">
+    <h2>Objectives</h2>
+    <ul>
+      <li>To establish a target number of problems to complete</li>
+      <li>To ensure all required problems are solved accurately</li>
+      <li>To allocate gameplay duration</li>
+    </ul>
+    <button onclick="showSlide(0)">Home</button>
+  </div>
+
+  <!-- Slide 3: How -->
+  <div class="slide" style="display:none;">
+    <h2>How</h2>
+    <ul>
+      <li>Set a daily problem goal</li>
+      <li>Complete all required problems</li>
+      <li>Redeem your earned points</li>
+    </ul>
+    <button onclick="showSlide(0)">Home</button>
+  </div>
+
+  <!-- Slide 4: Goals -->
+  <div class="slide" style="display:none;">
+    <h2>Goals</h2>
+    <ul>
+      <li>Productivity</li>
+      <li>Balance</li>
+      <li>Discipline</li>
+      <li>Enhance</li>
+    </ul>
+    <button onclick="showSlide(0)">Home</button>
+  </div>
+
+  <hr>
+  <p align="center">&copy; 2025 Game Lab. All rights reserved.</p>
+
+</body>
+</html>
